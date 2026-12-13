@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>IncidenciasApi</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.10" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\IncidenciasApi.Dominio\**\*.cs" LinkBase="Dominio" />
+    <Compile Include="..\IncidenciasApi.Aplicacion\**\*.cs" LinkBase="Aplicacion" />
+    <Compile Include="..\IncidenciasApi.Infraestructura\**\*.cs" LinkBase="Infraestructura" />
+  </ItemGroup>
+
+</Project>
